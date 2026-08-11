@@ -2,12 +2,27 @@
 
 namespace App\Models;
 
+use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
 class Alumni extends Model
 {
+
+use HasFactory;
+
     protected $table = 'alumni';
-    protected $fillable = ['nama','angkatan','email','pekerjaan','fakultas_id'];
+    protected $fillable = [
+    'nama',
+    'angkatan',
+    'email',
+    'pekerjaan',
+    'fakultas_id',
+    'status',
+    'perusahaan',
+    'jabatan',
+    'bidang_pekerjaan',
+];
 
     public function fakultas(): BelongsTo
     {

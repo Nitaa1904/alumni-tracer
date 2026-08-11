@@ -1,20 +1,29 @@
 <?php
 
 use App\Http\Controllers\ProfileController;
+use App\Http\Controllers\AlumniController;
+use App\Http\Controllers\DashboardController;
+use App\Http\Controllers\TracerStudyController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
     return view('home'); // view home kamu
 })->middleware(['auth'])->name('home');
 
-Route::resource('alumni', AlumniController::class)->middleware(['auth']);
+Route::get('/dashboard', [DashboardController::class, 'index'])
+    ->middleware(['auth', 'verified'])
+    ->name('dashboard');
 
-// Route alumni
-Route::resource('alumni', AlumniController::class)->middleware(['auth']);
+Route::resource('alumni', AlumniController::class)
+    ->parameters(['alumni' => 'alumni'])
+    ->middleware(['auth']);
 
-Route::get('/dashboard', function () {
-    return view('dashboard');
-})->middleware(['auth', 'verified'])->name('dashboard');
+Route::get('/tracer-study', [TracerStudyController::class, 'index'])
+    ->middleware(['auth'])
+    ->name('tracer.index');
+
+Route::get('/tracer-study/export', [TracerStudyController::class, 'export'])
+    ->name('tracer.export');
 
 Route::middleware('auth')->group(function () {
     Route::get('/profile', [ProfileController::class, 'edit'])->name('profile.edit');

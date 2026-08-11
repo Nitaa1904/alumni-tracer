@@ -1,61 +1,219 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Alumni Tracer
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+Aplikasi Alumni Tracer berbasis Laravel untuk mengelola data alumni dan memantau kondisi alumni setelah lulus.
 
-## About Laravel
+Project ini dibuat sebagai project portfolio untuk menunjukkan implementasi aplikasi web menggunakan Laravel dengan fitur CRUD, validasi, filtering, dashboard statistik, export data, dan automated testing.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## Fitur
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+- Authentication
+  - Login
+  - Register
+  - Logout
+  - Email verification
+  - Password reset
+  - Profile management
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+- Dashboard Statistik
+  - Total alumni
+  - Alumni bekerja
+  - Alumni wirausaha
+  - Alumni melanjutkan studi
+  - Alumni belum bekerja
 
-## Learning Laravel
+- Manajemen Data Alumni
+  - Tambah alumni
+  - Lihat data alumni
+  - Detail alumni
+  - Edit alumni
+  - Hapus alumni
+  - Pencarian berdasarkan nama
+  - Filter berdasarkan fakultas
+  - Pagination
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+- Tracer Study
+  - Status alumni setelah lulus
+  - Perusahaan / institusi
+  - Jabatan
+  - Bidang pekerjaan
+  - Filter berdasarkan nama
+  - Filter berdasarkan status
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+- Export Data
+  - Export data Tracer Study ke CSV
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+- Validasi
+  - Validasi data wajib
+  - Validasi format email
+  - Validasi email unik
+  - Validasi fakultas
+  - Validasi status alumni
+  - Validasi tahun angkatan
 
-## Laravel Sponsors
+- Automated Testing
+  - Feature testing menggunakan Pest
+  - Pengujian authentication
+  - Pengujian CRUD alumni
+  - Pengujian validasi
+  - Pengujian Tracer Study
+  - Pengujian filtering
+  - Pengujian export CSV
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+## Teknologi
 
-### Premium Partners
+- PHP 8.2+
+- Laravel 12
+- Laravel Breeze
+- Blade
+- Tailwind CSS
+- Alpine.js
+- Vite
+- Pest
+- Faker
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+## Struktur Fitur
 
-## Contributing
+```text
+Alumni Tracer
+│
+├── Authentication
+│   ├── Login
+│   ├── Register
+│   ├── Email Verification
+│   ├── Password Reset
+│   └── Profile
+│
+├── Dashboard
+│   └── Statistik Alumni
+│
+├── Data Alumni
+│   ├── List
+│   ├── Detail
+│   ├── Tambah
+│   ├── Edit
+│   ├── Hapus
+│   ├── Search
+│   └── Filter Fakultas
+│
+└── Tracer Study
+    ├── Statistik
+    ├── Filter Nama
+    ├── Filter Status
+    └── Export CSV
+````
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+## Instalasi
 
-## Code of Conduct
+### 1. Clone Repository
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+```bash
+git clone https://github.com/Nitaa1904/alumni-tracer.git
+cd alumni-tracer
+```
 
-## Security Vulnerabilities
+### 2. Install Dependency PHP
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+```bash
+composer install
+```
 
-## License
+### 3. Install Dependency Frontend
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+```bash
+npm install
+```
+
+### 4. Konfigurasi Environment
+
+Copy file environment:
+
+```bash
+cp .env.example .env
+```
+
+Untuk Windows:
+
+```cmd
+copy .env.example .env
+```
+
+Kemudian generate application key:
+
+```bash
+php artisan key:generate
+```
+
+### 5. Konfigurasi Database
+
+Sesuaikan konfigurasi database pada file `.env`.
+
+Setelah database siap, jalankan migration:
+
+```bash
+php artisan migrate
+```
+
+### 6. Jalankan Aplikasi
+
+Terminal pertama:
+
+```bash
+php artisan serve
+```
+
+Terminal kedua:
+
+```bash
+npm run dev
+```
+
+Aplikasi dapat diakses melalui:
+
+```text
+http://127.0.0.1:8000
+```
+
+## Testing
+
+Automated testing dijalankan menggunakan Pest.
+
+Untuk menjalankan seluruh test:
+
+```bash
+php artisan test
+```
+
+Hasil pengujian terakhir:
+
+```text
+Tests:       38 passed
+Assertions:  97
+Failed:      0
+```
+
+Seluruh test pada pengujian terakhir berhasil.
+
+### Test yang Dicakup
+
+* Authentication
+* Registration
+* Email verification
+* Password reset
+* Profile
+* Authorization akses halaman
+* CRUD Alumni
+* Validasi Alumni
+* Tracer Study
+* Statistik Tracer Study
+* Filter Tracer Study
+* Export CSV
+
+## Catatan
+
+Project ini dikembangkan sebagai aplikasi sederhana untuk pengelolaan data alumni dan tracer study. Fokus utama pengembangan adalah fungsi inti, validasi data, kemudahan penggunaan, serta pengujian fitur utama.
+
+## Author
+
+Nita Fitrotul Mar’ah
+
+````

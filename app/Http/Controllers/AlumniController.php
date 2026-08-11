@@ -10,12 +10,6 @@ use Illuminate\Http\Request;
 
 class AlumniController extends Controller
 {
-    // proteksi login untuk semua aksi
-    public function __construct()
-    {
-        $this->middleware('auth');
-    }
-
     public function index(Request $request)
     {
         $q = Alumni::with('fakultas')
