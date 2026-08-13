@@ -1,77 +1,88 @@
 # Alumni Tracer
 
-Aplikasi Alumni Tracer berbasis Laravel untuk mengelola data alumni dan memantau kondisi alumni setelah lulus.
+A web-based Alumni Tracer Study application built with Laravel to manage alumni data and monitor alumni outcomes after graduation.
 
-Project ini dibuat sebagai project portfolio untuk menunjukkan implementasi aplikasi web menggunakan Laravel dengan fitur CRUD, validasi, filtering, dashboard statistik, export data, dan automated testing.
+This project was developed as a portfolio project to demonstrate practical experience in Laravel web application development, including authentication, CRUD operations, data validation, filtering, statistical dashboards, CSV export, automated testing, and Docker-based deployment configuration.
 
-## Fitur
+## Features
 
-- Authentication
-  - Login
-  - Register
-  - Logout
-  - Email verification
-  - Password reset
-  - Profile management
+### Authentication
+- Login
+- Registration
+- Logout
+- Email verification
+- Password reset
+- Profile management
 
-- Dashboard Statistik
-  - Total alumni
-  - Alumni bekerja
-  - Alumni wirausaha
-  - Alumni melanjutkan studi
-  - Alumni belum bekerja
+### Dashboard
+- Total alumni statistics
+- Working alumni statistics
+- Entrepreneur statistics
+- Further study statistics
+- Unemployed alumni statistics
 
-- Manajemen Data Alumni
-  - Tambah alumni
-  - Lihat data alumni
-  - Detail alumni
-  - Edit alumni
-  - Hapus alumni
-  - Pencarian berdasarkan nama
-  - Filter berdasarkan fakultas
-  - Pagination
+### Alumni Management
+- Add alumni
+- View alumni list
+- View alumni details
+- Edit alumni data
+- Delete alumni data
+- Search alumni by name
+- Filter alumni by faculty
+- Pagination
 
-- Tracer Study
-  - Status alumni setelah lulus
-  - Perusahaan / institusi
-  - Jabatan
-  - Bidang pekerjaan
-  - Filter berdasarkan nama
-  - Filter berdasarkan status
+### Tracer Study
+- Track alumni status after graduation
+- Company / institution information
+- Position information
+- Employment field
+- Search by alumni name
+- Filter by alumni status
+- Tracer Study statistics
 
-- Export Data
-  - Export data Tracer Study ke CSV
+### Data Export
+- Export Tracer Study data to CSV
 
-- Validasi
-  - Validasi data wajib
-  - Validasi format email
-  - Validasi email unik
-  - Validasi fakultas
-  - Validasi status alumni
-  - Validasi tahun angkatan
+### Validation
+- Required field validation
+- Email format validation
+- Unique email validation
+- Faculty validation
+- Alumni status validation
+- Graduation year validation
 
-- Automated Testing
-  - Feature testing menggunakan Pest
-  - Pengujian authentication
-  - Pengujian CRUD alumni
-  - Pengujian validasi
-  - Pengujian Tracer Study
-  - Pengujian filtering
-  - Pengujian export CSV
+### Automated Testing
+- Authentication testing
+- Registration testing
+- Email verification testing
+- Password reset testing
+- Profile testing
+- Authorization testing
+- Alumni CRUD testing
+- Alumni validation testing
+- Tracer Study testing
+- Statistical testing
+- Filtering testing
+- CSV export testing
 
-## Teknologi
+## Tech Stack
 
-- PHP 8.2+
-- Laravel 12
-- Laravel Breeze
-- Blade
-- Tailwind CSS
-- Alpine.js
-- Vite
-- Pest
-- Faker
+| Technology | Usage |
+|---|---|
+| PHP 8.2+ | Backend programming language |
+| Laravel 12 | Web application framework |
+| Laravel Breeze | Authentication scaffolding |
+| Blade | Server-side templating |
+| Tailwind CSS | UI styling |
+| Alpine.js | Frontend interactions |
+| Vite | Frontend asset bundling |
+| Pest | Automated testing |
+| Faker | Test data generation |
+| PostgreSQL | Database |
+| Docker | Application containerization |
+| Apache | Web server |
 
-## Struktur Fitur
+## Application Structure
 
 ```text
 Alumni Tracer
@@ -81,109 +92,88 @@ Alumni Tracer
 │   ├── Register
 │   ├── Email Verification
 │   ├── Password Reset
-│   └── Profile
+│   └── Profile Management
 │
 ├── Dashboard
-│   └── Statistik Alumni
+│   └── Alumni Statistics
 │
-├── Data Alumni
+├── Alumni Management
 │   ├── List
 │   ├── Detail
-│   ├── Tambah
+│   ├── Create
 │   ├── Edit
-│   ├── Hapus
+│   ├── Delete
 │   ├── Search
-│   └── Filter Fakultas
+│   ├── Faculty Filter
+│   └── Pagination
 │
 └── Tracer Study
-    ├── Statistik
-    ├── Filter Nama
-    ├── Filter Status
-    └── Export CSV
+    ├── Statistics
+    ├── Name Filter
+    ├── Status Filter
+    └── CSV Export
 ````
 
-## Instalasi
+## Key Implementation
 
-### 1. Clone Repository
+### Authentication
 
-```bash
-git clone https://github.com/Nitaa1904/alumni-tracer.git
-cd alumni-tracer
-```
+The application provides a complete authentication flow including:
 
-### 2. Install Dependency PHP
+* User registration
+* Login and logout
+* Email verification
+* Password reset
+* Profile management
+* Protected application pages
 
-```bash
-composer install
-```
+### Alumni Data Management
 
-### 3. Install Dependency Frontend
+The application implements CRUD functionality for alumni records with validation and relationship handling.
 
-```bash
-npm install
-```
+Users can:
 
-### 4. Konfigurasi Environment
+* Create alumni records
+* View detailed alumni information
+* Update alumni records
+* Delete alumni records
+* Search alumni by name
+* Filter alumni by faculty
+* Navigate data using pagination
 
-Copy file environment:
+### Tracer Study
 
-```bash
-cp .env.example .env
-```
+Tracer Study data is integrated with alumni records to provide information about alumni outcomes after graduation.
 
-Untuk Windows:
+The system supports several alumni statuses:
 
-```cmd
-copy .env.example .env
-```
+* Working
+* Entrepreneurship
+* Further Study
+* Not Working
 
-Kemudian generate application key:
+The Tracer Study page provides summary statistics, filtering, and CSV export functionality.
 
-```bash
-php artisan key:generate
-```
+### Data Validation
 
-### 5. Konfigurasi Database
+Form requests are validated before data is stored or updated.
 
-Sesuaikan konfigurasi database pada file `.env`.
+Validation includes:
 
-Setelah database siap, jalankan migration:
+* Required fields
+* Email format
+* Email uniqueness
+* Faculty relationship
+* Alumni status
+* Graduation year format
 
-```bash
-php artisan migrate
-```
+Validation errors are displayed directly on the form to provide feedback to users.
 
-### 6. Jalankan Aplikasi
+## Automated Testing
 
-Terminal pertama:
+The project uses **Pest** for automated feature testing.
 
-```bash
-php artisan serve
-```
-
-Terminal kedua:
-
-```bash
-npm run dev
-```
-
-Aplikasi dapat diakses melalui:
-
-```text
-http://127.0.0.1:8000
-```
-
-## Testing
-
-Automated testing dijalankan menggunakan Pest.
-
-Untuk menjalankan seluruh test:
-
-```bash
-php artisan test
-```
-
-Hasil pengujian terakhir:
+The latest test run produced:
 
 ```text
 Tests:       38 passed
@@ -191,29 +181,207 @@ Assertions:  97
 Failed:      0
 ```
 
-Seluruh test pada pengujian terakhir berhasil.
-
-### Test yang Dicakup
+The test suite covers:
 
 * Authentication
 * Registration
 * Email verification
 * Password reset
-* Profile
-* Authorization akses halaman
-* CRUD Alumni
-* Validasi Alumni
+* Profile management
+* Authorization
+* Alumni CRUD
+* Input validation
 * Tracer Study
-* Statistik Tracer Study
-* Filter Tracer Study
-* Export CSV
+* Statistics
+* Filtering
+* CSV export
 
-## Catatan
+The automated tests help verify that the application's main workflows continue to function correctly after changes.
 
-Project ini dikembangkan sebagai aplikasi sederhana untuk pengelolaan data alumni dan tracer study. Fokus utama pengembangan adalah fungsi inti, validasi data, kemudahan penggunaan, serta pengujian fitur utama.
+## Docker
+
+The project includes a Dockerfile with a multi-stage build.
+
+### Frontend Build
+
+The first stage uses Node.js to:
+
+1. Install frontend dependencies
+2. Build Vite assets
+3. Generate the production frontend build
+
+### Laravel Application
+
+The second stage uses PHP with Apache to:
+
+1. Install required PHP extensions
+2. Configure Apache rewrite support
+3. Install Composer dependencies
+4. Copy the Laravel application
+5. Copy the generated frontend assets
+6. Configure Laravel storage and cache permissions
+
+The container is configured to serve the Laravel application from the `public` directory.
+
+## Local Installation
+
+### Requirements
+
+Make sure the following are installed:
+
+* PHP 8.2+
+* Composer
+* Node.js
+* npm
+* PostgreSQL
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/Nitaa1904/alumni-tracer.git
+cd alumni-tracer
+```
+
+### 2. Install PHP Dependencies
+
+```bash
+composer install
+```
+
+### 3. Install Frontend Dependencies
+
+```bash
+npm install
+```
+
+### 4. Configure Environment
+
+Copy the example environment file:
+
+**Windows:**
+
+```bash
+copy .env.example .env
+```
+
+**Linux / macOS:**
+
+```bash
+cp .env.example .env
+```
+
+Generate the Laravel application key:
+
+```bash
+php artisan key:generate
+```
+
+### 5. Configure Database
+
+Update the database configuration in `.env` according to your PostgreSQL environment.
+
+Run the migrations:
+
+```bash
+php artisan migrate
+```
+
+### 6. Build Frontend Assets
+
+For development:
+
+```bash
+npm run dev
+```
+
+### 7. Run Laravel
+
+In another terminal:
+
+```bash
+php artisan serve
+```
+
+The application will be available at:
+
+```text
+http://127.0.0.1:8000
+```
+
+## Running Tests
+
+Run the complete automated test suite with:
+
+```bash
+php artisan test
+```
+
+Or run Pest directly:
+
+```bash
+./vendor/bin/pest
+```
+
+## Project Highlights
+
+* Built with Laravel 12
+* Complete authentication flow
+* CRUD-based alumni management
+* Relationship-based faculty filtering
+* Tracer Study management
+* Statistical dashboard
+* Search and filtering
+* CSV data export
+* Server-side validation
+* Automated feature testing with Pest
+* 38 passing tests and 97 assertions
+* Docker deployment configuration
+* Responsive web interface using Tailwind CSS
+
+## Screenshots
+
+### Login
+
+The application provides a dedicated authentication page for users to securely access the Alumni Tracer system.
+
+### Dashboard
+
+The dashboard provides an overview of alumni conditions after graduation through statistical cards and quick access to major application features.
+
+### Alumni Management
+
+The Alumni Management page provides search, faculty filtering, pagination, and CRUD operations for alumni records.
+
+### Alumni Form
+
+The alumni form handles both alumni information and Tracer Study data with server-side validation.
+
+### Tracer Study
+
+The Tracer Study page provides statistical summaries, search and status filtering, alumni outcome information, and CSV export functionality.
+
+## Purpose
+
+This project was developed as a portfolio project to demonstrate practical software engineering skills in:
+
+* Laravel web development
+* Backend application development
+* Database integration
+* Authentication and authorization
+* Form validation
+* CRUD implementation
+* Data filtering
+* Automated testing
+* Application deployment configuration
 
 ## Author
 
-Nita Fitrotul Mar’ah
+**Nita Fitrotul Mar’ah**
 
-````
+Software Engineering Graduate
+Telkom University Purwokerto
+
+* GitHub: [https://github.com/Nitaa1904](https://github.com/Nitaa1904)
+* LinkedIn: [https://linkedin.com/in/nitafitrotul](https://linkedin.com/in/nitafitrotul)
+* Portfolio: [https://nitaportfolio.vercel.app](https://nitaportfolio.vercel.app)
+
