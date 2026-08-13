@@ -343,22 +343,27 @@ Or run Pest directly:
 ### Login
 
 The application provides a dedicated authentication page for users to securely access the Alumni Tracer system.
+![Login Page](public/images/Login.png)
 
 ### Dashboard
 
 The dashboard provides an overview of alumni conditions after graduation through statistical cards and quick access to major application features.
+![Login Page](public/images/Dashboard.png)
 
 ### Alumni Management
 
 The Alumni Management page provides search, faculty filtering, pagination, and CRUD operations for alumni records.
+![Login Page](public/images/Alumni Manajement.png)
 
 ### Alumni Form
 
 The alumni form handles both alumni information and Tracer Study data with server-side validation.
+![Login Page](public/images/Alumni Form.png)
 
 ### Tracer Study
 
 The Tracer Study page provides statistical summaries, search and status filtering, alumni outcome information, and CSV export functionality.
+![Login Page](public/images/Tracer Study.png)
 
 ## Purpose
 
