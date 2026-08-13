@@ -353,17 +353,17 @@ The dashboard provides an overview of alumni conditions after graduation through
 ### Alumni Management
 
 The Alumni Management page provides search, faculty filtering, pagination, and CRUD operations for alumni records.
-![Login Page](public/images/Alumni Manajement.png)
+![Login Page](public/images/AlumniManajement.png)
 
 ### Alumni Form
 
 The alumni form handles both alumni information and Tracer Study data with server-side validation.
-![Login Page](public/images/Alumni Form.png)
+![Login Page](public/images/AlumniForm.png)
 
 ### Tracer Study
 
 The Tracer Study page provides statistical summaries, search and status filtering, alumni outcome information, and CSV export functionality.
-![Login Page](public/images/Tracer Study.png)
+![Login Page](public/images/TracerStudy.png)
 
 ## Purpose
 
